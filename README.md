@@ -1,2 +1,2 @@
-# Arul_Manoharan
-My Personal Blog
+# Arul_anoharan
+My Personal Blog site
